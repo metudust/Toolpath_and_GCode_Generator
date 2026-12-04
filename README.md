@@ -14,7 +14,7 @@ Artice link can be found at: https://www.mdpi.com/2504-4494/8/5/199
 <img width="45%" src="https://github.com/user-attachments/assets/b3f77b24-26c2-4022-a37a-9ce10f0fb7d1" align="left">
 
 # Licensing
-Copyright (c) 2021 Research on Applied Mechanics and Materials
+Copyright (c) 2024 Research on Applied Mechanics and Materials
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
